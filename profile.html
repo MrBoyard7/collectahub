@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile — CollectaHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo"><span class="logo-icon">◈</span>CollectaHub</a>
+      <div class="nav-links">
+        <a href="forum.html" class="nav-link">Forum</a>
+        <a href="trades.html" class="nav-link">Trades</a>
+        <a href="messages.html" class="nav-link">Messages</a>
+        <a href="profile.html" class="nav-link active">My Profile</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn btn-ghost">Sign in</button>
+        <button class="btn btn-primary">Join Free</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="profile-layout">
+
+    <!-- PROFILE HEADER -->
+    <div class="profile-header">
+      <div class="profile-avatar-lg">MK</div>
+      <div>
+        <div class="profile-name">Marcus Keller</div>
+        <div class="profile-handle">@AceTrader_MK · Member since Jan 2022</div>
+        <div class="profile-badges">
+          <span class="profile-badge badge-rep">⭐ 4.97 Rep</span>
+          <span class="profile-badge badge-verified">✓ Verified Trader</span>
+          <span class="profile-badge badge-top">🏆 Top 1% Trader</span>
+        </div>
+      </div>
+      <div class="profile-stats-bar">
+        <div class="profile-stat">
+          <div class="profile-stat-num" style="color:var(--green)">312</div>
+          <div class="profile-stat-label">Trades done</div>
+        </div>
+        <div class="profile-stat">
+          <div class="profile-stat-num" style="color:var(--yellow)">$48.2k</div>
+          <div class="profile-stat-label">Volume traded</div>
+        </div>
+        <div>
+          <button class="btn btn-accent" style="margin-bottom:8px;width:100%">💬 Message</button>
+          <button class="btn btn-ghost btn-sm" style="width:100%">Follow</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT / BIO -->
+    <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:24px;margin-bottom:24px">
+      <div class="profile-card-title">About</div>
+      <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.7">
+        Collecting since 2018. Specializing in Pokémon Base Set, 1st editions, and PSA/BGS graded slabs.
+        Fast shipper — always tracked + insured. 300+ flawless trades. DM me with offers, serious buyers only.
+        Currently hunting: Charizard Base 1st Ed PSA 9+, Pikachu Illustrator any grade.
+      </p>
+    </div>
+
+    <!-- MAIN GRID -->
+    <div class="profile-grid">
+
+      <!-- Collection Highlights -->
+      <div class="profile-card">
+        <div class="profile-card-title">Collection highlights</div>
+        <div class="collection-item">
+          <div>
+            <div class="collection-item-name">Charizard Base 1st Ed Shadowless</div>
+            <div style="font-size:0.75rem;color:var(--text-dim)">PSA 8 · #4/102</div>
+          </div>
+          <div class="collection-item-val">$4,200</div>
+        </div>
+        <div class="collection-item">
+          <div>
+            <div class="collection-item-name">Umbreon VMAX Alt Art</div>
+            <div style="font-size:0.75rem;color:var(--text-dim)">PSA 10 · #215/189</div>
+          </div>
+          <div class="collection-item-val">$680</div>
+        </div>
+        <div class="collection-item">
+          <div>
+            <div class="collection-item-name">Lugia Neo Genesis 1st Ed</div>
+            <div style="font-size:0.75rem;color:var(--text-dim)">BGS 9.5 · #9/111</div>
+          </div>
+          <div class="collection-item-val">$1,850</div>
+        </div>
+        <div class="collection-item">
+          <div>
+            <div class="collection-item-name">Espeon VMAX Alt Art</div>
+            <div style="font-size:0.75rem;color:var(--text-dim)">PSA 10 · #208/184</div>
+          </div>
+          <div class="collection-item-val">$380</div>
+        </div>
+        <div class="collection-item">
+          <div>
+            <div class="collection-item-name">Blastoise Base 1st Ed</div>
+            <div style="font-size:0.75rem;color:var(--text-dim)">PSA 9 · #2/102</div>
+          </div>
+          <div class="collection-item-val">$720</div>
+        </div>
+        <div style="margin-top:16px">
+          <button class="btn btn-ghost btn-sm" style="width:100%">View full collection (47 cards) →</button>
+        </div>
+      </div>
+
+      <!-- Trade History -->
+      <div class="profile-card">
+        <div class="profile-card-title">Recent trade history</div>
+        <div class="trade-history-item">
+          <div>
+            <div class="th-card">Pikachu VMAX Secret Rare</div>
+            <div class="th-partner">with @CollectKing_SL</div>
+          </div>
+          <span class="th-status status-done">✓ Complete</span>
+        </div>
+        <div class="trade-history-item">
+          <div>
+            <div class="th-card">Mewtwo V-Union Full Art</div>
+            <div class="th-partner">with @CardQueenAR</div>
+          </div>
+          <span class="th-status status-done">✓ Complete</span>
+        </div>
+        <div class="trade-history-item">
+          <div>
+            <div class="th-card">Rayquaza VMAX Alt Art</div>
+            <div class="th-partner">with @SkyDragon_TN</div>
+          </div>
+          <span class="th-status status-pending">⏳ Pending</span>
+        </div>
+        <div class="trade-history-item">
+          <div>
+            <div class="th-card">Charizard V Secret Rare</div>
+            <div class="th-partner">with @HoloHunter_BF</div>
+          </div>
+          <span class="th-status status-done">✓ Complete</span>
+        </div>
+        <div class="trade-history-item">
+          <div>
+            <div class="th-card">Gold Lugia EX PSA 10</div>
+            <div class="th-partner">with @VintageVault_PD</div>
+          </div>
+          <span class="th-status status-done">✓ Complete</span>
+        </div>
+        <div style="margin-top:16px">
+          <button class="btn btn-ghost btn-sm" style="width:100%">View all 312 trades →</button>
+        </div>
+      </div>
+
+      <!-- Recent activity -->
+      <div class="profile-card" style="grid-column: 1 / -1">
+        <div class="profile-card-title">Recent forum activity</div>
+        <div style="display:flex;flex-direction:column;gap:2px">
+          <a href="#" style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);font-size:0.88rem;transition:color 0.2s">
+            <span>💬 Replied to: <em>Is the Base Set Charizard bubble finally bursting?</em></span>
+            <span style="color:var(--text-dim);white-space:nowrap;margin-left:16px">3h ago</span>
+          </a>
+          <a href="#" style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);font-size:0.88rem">
+            <span>📝 Posted: <em>[WTS] 1st Ed Holographic Lot — 12 cards, bulk deal</em></span>
+            <span style="color:var(--text-dim);white-space:nowrap;margin-left:16px">Yesterday</span>
+          </a>
+          <a href="#" style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);font-size:0.88rem">
+            <span>⭐ Left feedback for @CardQueenAR — 5 stars, "Fantastic trade, super fast!"</span>
+            <span style="color:var(--text-dim);white-space:nowrap;margin-left:16px">2 days ago</span>
+          </a>
+          <a href="#" style="display:flex;justify-content:space-between;padding:10px 0;text-decoration:none;color:var(--text);font-size:0.88rem">
+            <span>💬 Replied to: <em>My $0 → $10,000 journey flipping Pokémon cards</em></span>
+            <span style="color:var(--text-dim);white-space:nowrap;margin-left:16px">3 days ago</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

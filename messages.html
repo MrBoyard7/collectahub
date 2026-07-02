@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Messages — CollectaHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo"><span class="logo-icon">◈</span>CollectaHub</a>
+      <div class="nav-links">
+        <a href="forum.html" class="nav-link">Forum</a>
+        <a href="trades.html" class="nav-link">Trades</a>
+        <a href="messages.html" class="nav-link active">Messages</a>
+        <a href="profile.html" class="nav-link">My Profile</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn btn-ghost">Sign in</button>
+        <button class="btn btn-primary">Join Free</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="messages-layout">
+
+    <!-- CONVERSATIONS LIST -->
+    <div class="convo-list">
+      <div class="convo-list-header">Messages</div>
+
+      <div class="convo-item active">
+        <div class="avatar av-yellow">SL</div>
+        <div class="convo-info">
+          <div class="convo-name">CollectKing_SL</div>
+          <div class="convo-preview">I can do $340 for the Umbreon, let me know</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px">
+          <span class="convo-time">2m</span>
+          <span class="unread-dot"></span>
+        </div>
+      </div>
+
+      <div class="convo-item">
+        <div class="avatar av-green">AR</div>
+        <div class="convo-info">
+          <div class="convo-name">CardQueenAR</div>
+          <div class="convo-preview">Trade confirmed! I'll ship tomorrow morning</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px">
+          <span class="convo-time">1h</span>
+        </div>
+      </div>
+
+      <div class="convo-item">
+        <div class="avatar av-coral">JD</div>
+        <div class="convo-info">
+          <div class="convo-name">HoloHunter_JD</div>
+          <div class="convo-preview">Do you have tracking for the package?</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px">
+          <span class="convo-time">3h</span>
+          <span class="unread-dot"></span>
+        </div>
+      </div>
+
+      <div class="convo-item">
+        <div class="avatar av-purple">TN</div>
+        <div class="convo-info">
+          <div class="convo-name">SkyDragon_TN</div>
+          <div class="convo-preview">What's your bottom dollar on the Rayquaza?</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px">
+          <span class="convo-time">Yesterday</span>
+        </div>
+      </div>
+
+      <div class="convo-item">
+        <div class="avatar av-yellow">BF</div>
+        <div class="convo-info">
+          <div class="convo-name">VintageVault_BF</div>
+          <div class="convo-preview">Got the lot, all cards look great! 5 stars ⭐</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px">
+          <span class="convo-time">2d</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHAT PANEL -->
+    <div class="chat-panel">
+      <div class="chat-header">
+        <div class="avatar av-yellow">SL</div>
+        <div class="chat-header-info">
+          <div class="chat-header-name">CollectKing_SL</div>
+          <div class="chat-header-status">● Online · ⭐ 4.95 Rep · 187 trades</div>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button class="btn btn-ghost btn-sm">View Profile</button>
+          <button class="btn btn-accent btn-sm">📋 Make Trade Offer</button>
+        </div>
+      </div>
+
+      <div class="chat-body">
+
+        <div class="message">
+          <div class="avatar av-yellow" style="width:32px;height:32px;font-size:0.7rem;flex-shrink:0;align-self:flex-end">SL</div>
+          <div>
+            <div class="message-bubble">Hey! Saw your listing for the Umbreon VMAX Alt Art PSA 10. Is it still available?</div>
+            <div class="message-time">10:24 AM</div>
+          </div>
+        </div>
+
+        <div class="message mine">
+          <div>
+            <div class="message-bubble">Yes it is! Asking $420 shipped with insurance. Card is pristine, bought the slab directly from PSA last month.</div>
+            <div class="message-time">10:31 AM</div>
+          </div>
+        </div>
+
+        <div class="message">
+          <div class="avatar av-yellow" style="width:32px;height:32px;font-size:0.7rem;flex-shrink:0;align-self:flex-end">SL</div>
+          <div>
+            <div class="message-bubble">Nice! Can you share some photos? Also, would you consider $370?
+            <div class="trade-proposal">
+              <div class="proposal-title">📋 Counter Offer</div>
+              <div class="proposal-details">Umbreon VMAX Alt Art #215/189 PSA 10<br>Offered price: <strong style="color:var(--yellow)">$370</strong> (vs. asking $420)</div>
+            </div>
+            </div>
+            <div class="message-time">10:35 AM</div>
+          </div>
+        </div>
+
+        <div class="message mine">
+          <div>
+            <div class="message-bubble">Here are the photos: [Link to Google Drive folder]. Best I can do is $395 shipped — that's already below market. PSA 10s of this card have been selling for $440+ on eBay recently.</div>
+            <div class="message-time">10:42 AM</div>
+          </div>
+        </div>
+
+        <div class="message">
+          <div class="avatar av-yellow" style="width:32px;height:32px;font-size:0.7rem;flex-shrink:0;align-self:flex-end">SL</div>
+          <div>
+            <div class="message-bubble">Fair enough, those photos look great! How about $385 and I'll leave you an instant 5-star review once I receive it?</div>
+            <div class="message-time">10:48 AM</div>
+          </div>
+        </div>
+
+        <div class="message mine">
+          <div>
+            <div class="message-bubble">Deal at $385 shipped with signature confirmation. Send PayPal F&F or Venmo and I'll pack it up today. 📦</div>
+            <div class="message-time">10:52 AM</div>
+          </div>
+        </div>
+
+        <div class="message">
+          <div class="avatar av-yellow" style="width:32px;height:32px;font-size:0.7rem;flex-shrink:0;align-self:flex-end">SL</div>
+          <div>
+            <div class="message-bubble">I can do $340 for the Umbreon, let me know what you think!
+            <div class="trade-proposal">
+              <div class="proposal-title">📋 Updated Counter Offer</div>
+              <div class="proposal-details">Umbreon VMAX Alt Art #215/189 PSA 10<br>New offer: <strong style="color:var(--yellow)">$340</strong> shipped</div>
+            </div>
+            </div>
+            <div class="message-time">Just now</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="chat-input-bar">
+        <input class="chat-input" type="text" placeholder="Reply to CollectKing_SL…" />
+        <button class="btn btn-ghost btn-sm">📋 Trade Offer</button>
+        <button class="btn btn-primary btn-sm">Send →</button>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forum — CollectaHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">◈</span>
+        CollectaHub
+      </a>
+      <div class="nav-links">
+        <a href="forum.html" class="nav-link active">Forum</a>
+        <a href="trades.html" class="nav-link">Trades</a>
+        <a href="messages.html" class="nav-link">Messages</a>
+        <a href="profile.html" class="nav-link">My Profile</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn btn-ghost">Sign in</button>
+        <button class="btn btn-primary">Join Free</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="forum-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-section">
+        <div class="sidebar-title">Browse</div>
+        <a class="sidebar-item active" href="#">🏠 All Discussions</a>
+        <a class="sidebar-item" href="#">🔥 Trending</a>
+        <a class="sidebar-item" href="#">⭐ My Bookmarks</a>
+        <a class="sidebar-item" href="#">📝 My Posts</a>
+      </div>
+      <div class="sidebar-section">
+        <div class="sidebar-title">Categories</div>
+        <a class="sidebar-item" href="#">🎴 Pokémon TCG <span class="sidebar-count">1.2k</span></a>
+        <a class="sidebar-item" href="#">🏀 Sports Cards <span class="sidebar-count">876</span></a>
+        <a class="sidebar-item" href="#">⚔️ Yu-Gi-Oh! <span class="sidebar-count">592</span></a>
+        <a class="sidebar-item" href="#">🃏 Magic: The Gathering <span class="sidebar-count">430</span></a>
+        <a class="sidebar-item" href="#">🏆 Vintage & Rare <span class="sidebar-count">318</span></a>
+        <a class="sidebar-item" href="#">💰 Price Check <span class="sidebar-count">207</span></a>
+        <a class="sidebar-item" href="#">📦 Buying / Selling <span class="sidebar-count">944</span></a>
+        <a class="sidebar-item" href="#">🔄 Trades <span class="sidebar-count">1.5k</span></a>
+      </div>
+      <div class="sidebar-section">
+        <button class="btn btn-primary" style="width:100%;justify-content:center">+ New Thread</button>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="forum-main">
+      <div class="forum-toolbar">
+        <div class="search-bar">
+          <span class="search-icon">🔍</span>
+          <input type="text" placeholder="Search discussions, cards, users…" />
+        </div>
+        <select style="background:var(--surface);border:1px solid var(--border);color:var(--text);padding:10px 14px;border-radius:var(--radius);font-family:var(--font-body);font-size:0.88rem;outline:none;cursor:pointer">
+          <option>Latest</option>
+          <option>Top rated</option>
+          <option>Most replies</option>
+          <option>Unanswered</option>
+        </select>
+        <select style="background:var(--surface);border:1px solid var(--border);color:var(--text);padding:10px 14px;border-radius:var(--radius);font-family:var(--font-body);font-size:0.88rem;outline:none;cursor:pointer">
+          <option>All types</option>
+          <option>WTB</option>
+          <option>WTS</option>
+          <option>H/W</option>
+          <option>Discussion</option>
+        </select>
+      </div>
+
+      <div class="thread-list">
+
+        <a href="#" class="thread-item pinned">
+          <div class="thread-votes">
+            <div class="vote-count" style="color:var(--yellow)">📌</div>
+            <div class="vote-label">pinned</div>
+          </div>
+          <div class="thread-content">
+            <div class="thread-tags">
+              <span class="tag tag-pinned">📌 Pinned</span>
+              <span class="tag tag-discussion">Discussion</span>
+            </div>
+            <div class="thread-title">Welcome to CollectaHub — Rules, Trading Guidelines & How to Use the Platform</div>
+            <div class="thread-meta">
+              <span>👤 Moderator Team</span>
+              <span>🕐 Stickied forever</span>
+            </div>
+          </div>
+          <div class="thread-stats">
+            <span>💬 248 replies</span>
+            <span>👁 14.2k views</span>
+          </div>
+        </a>
+
+        <a href="#" class="thread-item">
+          <div class="thread-votes">
+            <div class="vote-count">247</div>
+            <div class="vote-label">upvotes</div>
+          </div>
+          <div class="thread-content">
+            <div class="thread-tags">
+              <span class="tag tag-discussion">Discussion</span>
+              <span class="tag tag-psa">PSA Grading</span>
+            </div>
+            <div class="thread-title">Is the Base Set Charizard bubble finally bursting? Let's talk market correction.</div>
+            <div class="thread-meta">
+              <span>👤 AceTrader_MK</span>
+              <span>🕐 3 hours ago</span>
+              <span>🎴 Pokémon TCG</span>
+            </div>
+          </div>
+          <div class="thread-stats">
+            <span>💬 94 replies</span>
+            <span>👁 3,840 views</span>
+          </div>
+        </a>
+
+        <a href="#" class="thread-item">
+          <div class="thread-votes">
+            <div class="vote-count">183</div>
+            <div class="vote-label">upvotes</div>
+          </div>
+          <div class="thread-content">
+            <div class="thread-tags">
+              <span class="tag tag-wtb">WTB</span>
+            </div>
+            <div class="thread-title">[WTB] Pikachu Illustrator — any grade, serious offers only, have PayPal/BTC ready</div>
+            <div class="thread-meta">
+              <span>👤 LegendHunter_JS</span>
+              <span>🕐 5 hours ago</span>
+              <span>🎴 Pokémon TCG</span>
+            </div>
+          </div>
+          <div class="thread-stats">
+            <span>💬 27 replies</span>
+            <span>👁 1,210 views</span>
+          </div>
+        </a>
+
+        <a href="#" class="thread-item">
+          <div class="thread-votes">
+            <div class="vote-count">156</div>
+            <div class="vote-label">upvotes</div>
+          </div>
+          <div class="thread-content">
+            <div class="thread-tags">
+              <span class="tag tag-discussion">Discussion</span>
+            </div>
+            <div class="thread-title">My $0 → $10,000 journey flipping Pokémon cards — full breakdown, no BS</div>
+            <div class="thread-meta">
+              <span>👤 FlipKingRV</span>
+              <span>🕐 Yesterday</span>
+              <span>🎴 Pokémon TCG</span>
+            </div>
+          </div>
+          <div class="thread-stats">
+            <span>💬 312 replies</span>
+            <span>👁 22.5k views</span>
+          </div>
+        </a>
+
+        <a href="#" class="thread-item">
+          <div class="thread-votes">
+            <div class="vote-count">142</div>
+            <div class="vote-label">upvotes</div>
+          </div>
+          <div class="thread-content">
+            <div class="thread-tags">
+              <span class="tag tag-wts">WTS</span>
+              <span class="tag tag-psa">PSA 10</span>
+            </div>
+            <div class="thread-title">[WTS] Umbreon VMAX Alt Art #215/189 PSA 10 — $420 shipped, photos included</div>
+            <div class="thread-meta">
+              <span>👤 NightDealsTN</span>
+              <span>🕐 8 hours ago</span>
+              <span>🎴 Pokémon TCG</span>
+            </div>
+          </div>
+          <div class="thread-stats">
+            <span>💬 18 replies</span>
+            <span>👁 887 views</span>
+          </div>
+        </a>
+
+        <a href="#" class="thread-item">
+          <div class="thread-votes">
+            <div class="vote-count">98</div>
+            <div class="vote-label">upvotes</div>
+          </div>
+          <div class="thread-content">
+            <div class="thread-tags">
+              <span class="tag tag-discussion">Discussion</span>
+            </div>
+            <div class="thread-title">Jordan RC PSA 10 just sold for $738k — where does this leave Lebron rookies?</div>
+            <div class="thread-meta">
+              <span>👤 CardMarketWatch</span>
+              <span>🕐 14 hours ago</span>
+              <span>🏀 Sports Cards</span>
+            </div>
+          </div>
+          <div class="thread-stats">
+            <span>💬 67 replies</span>
+            <span>👁 5,320 views</span>
+          </div>
+        </a>
+
+        <a href="#" class="thread-item">
+          <div class="thread-votes">
+            <div class="vote-count">87</div>
+            <div class="vote-label">upvotes</div>
+          </div>
+          <div class="thread-content">
+            <div class="thread-tags">
+              <span class="tag tag-hw">H/W</span>
+            </div>
+            <div class="thread-title">[H] Charizard VMAX Secret Rare [W] Rayquaza VMAX Alt Art or equivalent value offers</div>
+            <div class="thread-meta">
+              <span>👤 SwapMasterAR</span>
+              <span>🕐 2 days ago</span>
+              <span>🎴 Pokémon TCG</span>
+            </div>
+          </div>
+          <div class="thread-stats">
+            <span>💬 33 replies</span>
+            <span>👁 1,440 views</span>
+          </div>
+        </a>
+
+        <a href="#" class="thread-item">
+          <div class="thread-votes">
+            <div class="vote-count">74</div>
+            <div class="vote-label">upvotes</div>
+          </div>
+          <div class="thread-content">
+            <div class="thread-tags">
+              <span class="tag tag-discussion">Discussion</span>
+            </div>
+            <div class="thread-title">Blue-Eyes White Dragon LOB 1st Edition — pricing guide 2025 (updated quarterly)</div>
+            <div class="thread-meta">
+              <span>👤 YugiOhLore_CF</span>
+              <span>🕐 3 days ago</span>
+              <span>⚔️ Yu-Gi-Oh!</span>
+            </div>
+          </div>
+          <div class="thread-stats">
+            <span>💬 41 replies</span>
+            <span>👁 2,110 views</span>
+          </div>
+        </a>
+
+      </div>
+
+      <!-- Pagination -->
+      <div style="display:flex;justify-content:center;gap:8px;margin-top:32px;flex-wrap:wrap">
+        <button class="btn btn-ghost btn-sm">← Prev</button>
+        <button class="btn btn-primary btn-sm">1</button>
+        <button class="btn btn-ghost btn-sm">2</button>
+        <button class="btn btn-ghost btn-sm">3</button>
+        <span style="display:flex;align-items:center;color:var(--text-dim);padding:0 8px">…</span>
+        <button class="btn btn-ghost btn-sm">48</button>
+        <button class="btn btn-ghost btn-sm">Next →</button>
+      </div>
+    </main>
+
+  </div>
+
+</body>
+</html>

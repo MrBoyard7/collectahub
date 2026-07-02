@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trades — CollectaHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .trades-layout {
+      max-width: 1160px;
+      margin: 40px auto;
+      padding: 0 24px;
+    }
+    .trades-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 32px;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .filter-bar {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .filter-select {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: var(--radius);
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      outline: none;
+      cursor: pointer;
+      transition: border-color var(--transition);
+    }
+    .filter-select:focus { border-color: var(--yellow); }
+    .price-filter {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    .price-filter input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 12px;
+      border-radius: var(--radius);
+      font-size: 0.82rem;
+      width: 90px;
+      outline: none;
+      font-family: var(--font-body);
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .listing-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      transition: all var(--transition);
+      cursor: pointer;
+      text-decoration: none;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+    }
+    .listing-card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+    }
+    .card-img {
+      height: 160px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+      position: relative;
+    }
+    .card-img-pokemon { background: linear-gradient(135deg, #1a1d35 0%, #2a1f50 100%); }
+    .card-img-sports  { background: linear-gradient(135deg, #1a2035 0%, #1f3520 100%); }
+    .card-img-yugioh  { background: linear-gradient(135deg, #1a1520 0%, #352030 100%); }
+    .listing-type-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+    }
+    .listing-grade {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(0,0,0,0.6);
+      color: var(--yellow);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      border: 1px solid rgba(255,215,0,0.25);
+    }
+    .listing-body {
+      padding: 16px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .listing-name {
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+      line-height: 1.3;
+    }
+    .listing-set {
+      font-size: 0.75rem;
+      color: var(--text-dim);
+      margin-bottom: 12px;
+    }
+    .listing-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: auto;
+    }
+    .listing-price {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--yellow);
+    }
+    .listing-seller {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+    .seller-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.6rem;
+      font-weight: 700;
+    }
+    .listing-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo"><span class="logo-icon">◈</span>CollectaHub</a>
+      <div class="nav-links">
+        <a href="forum.html" class="nav-link">Forum</a>
+        <a href="trades.html" class="nav-link active">Trades</a>
+        <a href="messages.html" class="nav-link">Messages</a>
+        <a href="profile.html" class="nav-link">My Profile</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn btn-ghost">Sign in</button>
+        <button class="btn btn-primary">Join Free</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="trades-layout">
+    <div class="trades-header">
+      <div>
+        <h1 style="font-family:var(--font-display);font-size:1.8rem;font-weight:700;letter-spacing:-0.02em;margin-bottom:4px">Trade listings</h1>
+        <p style="color:var(--text-muted);font-size:0.9rem">4,820 active listings · Updated live</p>
+      </div>
+      <button class="btn btn-primary">+ Post a Listing</button>
+    </div>
+
+    <div class="filter-bar">
+      <div class="search-bar" style="max-width:320px;flex:none">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="Card name, set, player…" />
+      </div>
+      <select class="filter-select">
+        <option>All categories</option>
+        <option>Pokémon TCG</option>
+        <option>Sports Cards</option>
+        <option>Yu-Gi-Oh!</option>
+        <option>Magic: The Gathering</option>
+        <option>Vintage & Rare</option>
+      </select>
+      <select class="filter-select">
+        <option>All types</option>
+        <option>WTB — Buying</option>
+        <option>WTS — Selling</option>
+        <option>H/W — Trade</option>
+      </select>
+      <select class="filter-select">
+        <option>Any grade</option>
+        <option>Raw / Ungraded</option>
+        <option>PSA 10</option>
+        <option>PSA 9</option>
+        <option>PSA 8</option>
+        <option>BGS 9.5</option>
+        <option>CGC 10</option>
+      </select>
+      <div class="price-filter">
+        $<input type="number" placeholder="Min" />
+        –
+        $<input type="number" placeholder="Max" />
+      </div>
+      <select class="filter-select">
+        <option>Sort: Newest</option>
+        <option>Price: Low → High</option>
+        <option>Price: High → Low</option>
+        <option>Most contacted</option>
+      </select>
+    </div>
+
+    <div class="cards-grid">
+
+      <a href="#" class="listing-card">
+        <div class="card-img card-img-pokemon">
+          🐉
+          <span class="listing-type-badge"><span class="tag tag-wts">WTS</span></span>
+          <span class="listing-grade">PSA 10</span>
+        </div>
+        <div class="listing-body">
+          <div class="listing-name">Charizard VMAX Secret Rare Rainbow</div>
+          <div class="listing-set">Darkness Ablaze · #074/189</div>
+          <div class="listing-footer">
+            <div class="listing-price">$480</div>
+            <div class="listing-seller">
+              <div class="seller-dot av-purple">MK</div>
+              AceTrader_MK ⭐ 4.97
+            </div>
+          </div>
+          <div class="listing-actions">
+            <a href="messages.html" class="btn btn-accent btn-sm" style="flex:1;justify-content:center">💬 Message</a>
+            <button class="btn btn-ghost btn-sm">🔖</button>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="listing-card">
+        <div class="card-img card-img-pokemon">
+          🌙
+          <span class="listing-type-badge"><span class="tag tag-wts">WTS</span></span>
+          <span class="listing-grade">BGS 9.5</span>
+        </div>
+        <div class="listing-body">
+          <div class="listing-name">Umbreon VMAX Alt Art</div>
+          <div class="listing-set">Evolving Skies · #215/189</div>
+          <div class="listing-footer">
+            <div class="listing-price">$385</div>
+            <div class="listing-seller">
+              <div class="seller-dot av-yellow">SL</div>
+              CollectKing_SL ⭐ 4.95
+            </div>
+          </div>
+          <div class="listing-actions">
+            <a href="messages.html" class="btn btn-accent btn-sm" style="flex:1;justify-content:center">💬 Message</a>
+            <button class="btn btn-ghost btn-sm">🔖</button>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="listing-card">
+        <div class="card-img card-img-sports">
+          🏀
+          <span class="listing-type-badge"><span class="tag tag-wtb">WTB</span></span>
+          <span class="listing-grade">PSA 10</span>
+        </div>
+        <div class="listing-body">
+          <div class="listing-name">Michael Jordan Rookie Topps Chrome</div>
+          <div class="listing-set">1986–87 Fleer · #57/132</div>
+          <div class="listing-footer">
+            <div class="listing-price">Budget: $6k+</div>
+            <div class="listing-seller">
+              <div class="seller-dot av-green">AR</div>
+              CardQueenAR ⭐ 4.99
+            </div>
+          </div>
+          <div class="listing-actions">
+            <a href="messages.html" class="btn btn-accent btn-sm" style="flex:1;justify-content:center">💬 Contact</a>
+            <button class="btn btn-ghost btn-sm">🔖</button>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="listing-card">
+        <div class="card-img card-img-yugioh">
+          ⚔️
+          <span class="listing-type-badge"><span class="tag tag-wts">WTS</span></span>
+          <span class="listing-grade">CGC 8</span>
+        </div>
+        <div class="listing-body">
+          <div class="listing-name">Blue-Eyes White Dragon 1st Edition</div>
+          <div class="listing-set">Legend of Blue-Eyes White Dragon · LOB-001</div>
+          <div class="listing-footer">
+            <div class="listing-price">$1,200</div>
+            <div class="listing-seller">
+              <div class="seller-dot av-coral">JD</div>
+              YugiLord_JD ⭐ 4.88
+            </div>
+          </div>
+          <div class="listing-actions">
+            <a href="messages.html" class="btn btn-accent btn-sm" style="flex:1;justify-content:center">💬 Message</a>
+            <button class="btn btn-ghost btn-sm">🔖</button>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="listing-card">
+        <div class="card-img card-img-pokemon">
+          ⚡
+          <span class="listing-type-badge"><span class="tag tag-hw">H/W</span></span>
+          <span class="listing-grade">PSA 9</span>
+        </div>
+        <div class="listing-body">
+          <div class="listing-name">Pikachu VMAX Secret Rare Gold</div>
+          <div class="listing-set">Vivid Voltage · #188/185</div>
+          <div class="listing-footer">
+            <div class="listing-price">Trade</div>
+            <div class="listing-seller">
+              <div class="seller-dot av-purple">TN</div>
+              SkyDragon_TN ⭐ 4.92
+            </div>
+          </div>
+          <div class="listing-actions">
+            <a href="messages.html" class="btn btn-accent btn-sm" style="flex:1;justify-content:center">💬 Offer</a>
+            <button class="btn btn-ghost btn-sm">🔖</button>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="listing-card">
+        <div class="card-img card-img-pokemon">
+          🔮
+          <span class="listing-type-badge"><span class="tag tag-wts">WTS</span></span>
+          <span class="listing-grade">PSA 10</span>
+        </div>
+        <div class="listing-body">
+          <div class="listing-name">Mewtwo GX Full Art</div>
+          <div class="listing-set">Shining Legends · SV59/SV94</div>
+          <div class="listing-footer">
+            <div class="listing-price">$210</div>
+            <div class="listing-seller">
+              <div class="seller-dot av-yellow">BF</div>
+              VintageVault_BF ⭐ 5.00
+            </div>
+          </div>
+          <div class="listing-actions">
+            <a href="messages.html" class="btn btn-accent btn-sm" style="flex:1;justify-content:center">💬 Message</a>
+            <button class="btn btn-ghost btn-sm">🔖</button>
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- Load more -->
+    <div style="text-align:center;margin-top:40px">
+      <button class="btn btn-ghost btn-lg">Load more listings (4,814 remaining)</button>
+    </div>
+  </div>
+
+</body>
+</html>
