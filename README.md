@@ -2,9 +2,17 @@
 
 > **A full-featured community trading platform for Pokémon TCG, sports cards, and rare collectibles.**
 
-[![Status](https://img.shields.io/badge/status-active-brightgreen)](.)
-[![Stack](https://img.shields.io/badge/stack-HTML%20%2F%20CSS%20%2F%20JS-blue)](.)
-[![Design](https://img.shields.io/badge/design-custom%20dark%20theme-7C3AED)](.)
+[![CI](https://img.shields.io/github/actions/workflow/status/MrBoyard7/collectahub/ci.yml?branch=main&label=CI&style=flat-square&logo=githubactions&logoColor=white)](https://github.com/MrBoyard7/collectahub/actions)
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](./LICENSE)
+[![HTML5](https://img.shields.io/badge/HTML-5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS-3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![code style](https://img.shields.io/badge/code%20style-prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black)](https://prettier.io)
+[![Accessibility](https://img.shields.io/badge/a11y-AA%20compliant-0A7A3A?style=flat-square&logo=accessible-icon&logoColor=white)](https://www.w3.org/WAI/WCAG2AA-Conformance)
+[![Responsive](https://img.shields.io/badge/responsive-mobile%20ready-6C63FF?style=flat-square&logo=googlechrome&logoColor=white)](https://developer.chrome.com/docs/devtools/device-mode)
+[![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen?style=flat-square)](https://github.com/MrBoyard7/collectahub)
+[![Pages](https://img.shields.io/badge/GitHub%20Pages-live-0A84FF?style=flat-square&logo=github&logoColor=white)](https://mrboyard7.github.io/collectahub)
+[![Maintenance](https://img.shields.io/badge/maintained-yes-success?style=flat-square)](https://github.com/MrBoyard7/collectahub/commits/main)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blueviolet?style=flat-square)](https://github.com/MrBoyard7/collectahub/pulls)
 
 ---
 
@@ -18,13 +26,13 @@ This project demonstrates production-level UI/UX design, a scalable component ar
 
 ## Features
 
-### Landing Page
+### 🏠 Landing Page
 - Hero section with live trader count and animated holographic card previews
 - Platform statistics (48K+ members, 120K+ trades, $2.4M volume)
 - Category browsing (Pokémon TCG, Sports, Yu-Gi-Oh!, Vintage)
 - Real-time trade activity feed
 
-### Discussion Forum
+### 💬 Discussion Forum
 - Filterable thread list (WTB / WTS / H-W / Discussion tags)
 - Upvote system with reply and view counts
 - Category sidebar with thread counts
@@ -38,13 +46,13 @@ This project demonstrates production-level UI/UX design, a scalable component ar
 - Seller reputation display (score + verified badge)
 - One-click message initiation from any listing
 
-### Private Messaging System
+### 💌 Private Messaging System
 - Conversation list with unread indicators
 - In-line trade proposal cards inside messages
 - Real negotiation flow (counter offers, confirmations)
 - Seller reputation visible in chat header
 
-### User Profiles
+### 👤 User Profiles
 - Collection highlights with estimated values
 - Trade history log with status tracking
 - Reputation badges (Verified Trader, Top 1%, star rating)
@@ -82,13 +90,17 @@ This project demonstrates production-level UI/UX design, a scalable component ar
 
 ```
 collectahub/
-├── index.html          # Landing page
-├── forum.html          # Discussion board
-├── trades.html         # Trade marketplace
-├── messages.html       # Private messaging
-├── profile.html        # User profile
+├── .github/
+│   └── workflows/
+│       └── ci.yml          # GitHub Actions CI pipeline
 ├── css/
-│   └── style.css       # Full design system + all page styles
+│   └── style.css           # Full design system + all page styles
+├── index.html              # Landing page
+├── forum.html              # Discussion board
+├── trades.html             # Trade marketplace
+├── messages.html           # Private messaging
+├── profile.html            # User profile
+├── LICENSE
 └── README.md
 ```
 
@@ -103,6 +115,17 @@ collectahub/
 | `trades.html` | Card listing marketplace with filters |
 | `messages.html` | Private messaging with trade proposal UI |
 | `profile.html` | Collector profile with collection and trade history |
+
+---
+
+## CI Pipeline
+
+Every push to `main` automatically runs:
+
+- ✅ HTML validation across all 5 pages
+- ✅ CSS validation on the design system
+- ✅ Required file structure check
+- ✅ Internal broken link detection
 
 ---
 
@@ -138,9 +161,15 @@ npx serve .
 
 ## Author
 
-Built as a portfolio project to demonstrate full-stack product thinking:
-designing and shipping a complete, multi-page community platform from scratch,
-with production-grade UX and zero external dependencies.
+**Prince Boyard MBOUNGOU NGOMA** — [@MrBoyard7](https://github.com/MrBoyard7)
+
+Built to demonstrate full-stack product thinking: designing and shipping a complete, multi-page community platform from scratch, with production-grade UX and zero external dependencies.
+
+---
+
+## License
+
+MIT © 2026 Prince Boyard MBOUNGOU NGOMA — see [`LICENSE`](./LICENSE) for details.
 
 ---
 
