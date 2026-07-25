@@ -118,6 +118,25 @@ collectahub/
 
 ---
 
+## Screenshots
+
+![Landing Page](./screenshots/index.png)
+*Landing page — hero section with holographic card previews and live trade feed*
+
+![Forum](./screenshots/forum.png)
+*Discussion forum — filterable threads with WTB / WTS / H-W tags*
+
+![Trades](./screenshots/trades.png)
+*Trade marketplace — card listings with grade badges and multi-filter system*
+
+![Messages](./screenshots/messages.png)
+*Private messaging — inline trade proposals and negotiation flow*
+
+![Profile](./screenshots/profile.png)
+*User profile — collection highlights, trade history and reputation badges*
+
+---
+
 ## CI Pipeline
 
 Every push to `main` automatically runs:
