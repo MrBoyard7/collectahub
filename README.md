@@ -95,6 +95,12 @@ collectahub/
 │       └── ci.yml          # GitHub Actions CI pipeline
 ├── css/
 │   └── style.css           # Full design system + all page styles
+├── screenshots/
+│   ├── index.png           # Landing page screenshot
+│   ├── forum.png           # Forum screenshot
+│   ├── trades.png          # Trade marketplace screenshot
+│   ├── messages.png        # Private messaging screenshot
+│   └── profile.png         # User profile screenshot
 ├── index.html              # Landing page
 ├── forum.html              # Discussion board
 ├── trades.html             # Trade marketplace
